@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Urdu Typer – Settings</title><link rel="stylesheet" href="options.css"></head>
+<body><div class="app">
+<nav>
+  <div class="brand"><span class="name">Urdu Typer</span><small>Settings</small></div>
+  <a href="#general" data-t="general">General</a>
+  <a href="#words" data-t="words">My words</a>
+  <a href="#wordlist" data-t="wordlist">Word list</a>
+  <a href="#guide" data-t="guide">Guide</a>
+  <a href="#about" data-t="about">About</a>
+</nav>
+<main>
+  <section id="general">
+    <h1>General</h1>
+    <label>Number of suggestions <select id="max"><option>3</option><option>4</option><option>5</option></select></label>
+    <label>Suggestion font size <span class="rg"><input type="range" id="font" min="16" max="30"> <output id="fontv"></output></span></label>
+    <label>Theme <select id="theme"><option value="auto">Auto (match browser)</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+    <label>Use Urdu digits (۱۲۳) <input type="checkbox" id="digits" class="sw"></label>
+    <p id="pv" class="preview">یہ ایک مثال ہے · کیا حال ہے</p>
+  </section>
+
+  <section id="words" hidden>
+    <h1>My words</h1>
+    <p class="hint">Add your own spellings. They are always suggested first.</p>
+    <div class="add"><input id="rw" placeholder="Roman, e.g. yaar" dir="ltr"><input id="uw" placeholder="Urdu" dir="rtl"><button id="addw">Add</button></div>
+    <div id="list"></div>
+    <div class="btns"><button id="exp" class="ghost">Export</button><label class="btn ghost">Import<input type="file" id="imp" accept=".json" hidden></label><button id="clr" class="ghost">Reset learned choices</button></div>
+    <p id="msg" class="hint"></p>
+  </section>
+
+  <section id="wordlist" hidden>
+    <h1>Word list</h1>
+    <p>Import a list of Urdu words to improve accuracy for words that are not in the built-in dictionary.</p>
+    <p class="hint">Use a plain text file with one Urdu word per line, most common first. A frequency can follow each word (for example <code>کے 743949</code>). Only import lists you are allowed to use.</p>
+    <p id="wlcount" class="count"></p>
+    <div class="btns"><label class="btn">Import word list<input type="file" id="wlimp" accept=".txt,.csv,.sym,.tsv" hidden></label><button id="wlclr" class="ghost">Remove imported list</button></div>
+    <p id="wlmsg" class="hint"></p>
+  </section>
+
+  <section id="guide" hidden>
+    <h1>Guide</h1>
+    <table>
+      <tr><td><kbd>Space</kbd> / <kbd>Tab</kbd></td><td>Accept the suggestion</td></tr>
+      <tr><td><kbd>↑</kbd> <kbd>↓</kbd> / <kbd>1</kbd>–<kbd>5</kbd></td><td>Choose another suggestion</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>Close suggestions</td></tr>
+      <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Undo right after a word to get the Roman text back</td></tr>
+      <tr><td><kbd>Enter</kbd></td><td>Converts the word first; press again to send or add a new line</td></tr>
+      <tr><td><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd></td><td>Turn Urdu typing on or off</td></tr>
+      <tr><td><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd></td><td>Open the Urdu box (for pages like Google Docs)</td></tr>
+    </table>
+    <h2>Letters</h2>
+    <p class="cheat">aa ا · ee ی · oo و · kh خ · gh غ · sh ش · ch چ · bh بھ<br>Inside a word: T ٹ · D ڈ · R ڑ · N ں · S ص · Z ض · H ح · A ع</p>
+    <h2>Tips</h2>
+    <p class="hint">Emails, links, #tags and ALL-CAPS words are left unchanged. Turn the extension off for a site from the toolbar popup.</p>
+  </section>
+
+  <section id="about" hidden>
+    <h1>About</h1>
+    <p><b>Urdu Typer</b> <span id="ver"></span></p>
+    <p class="hint">Type Roman Urdu on any website and get Urdu script. Your text never leaves your browser: the extension makes no network requests and collects no data. Settings, your words and any imported word list are stored locally on this device.</p>
+  </section>
+</main></div>
+<script src="options.js"></script>
+</body></html>

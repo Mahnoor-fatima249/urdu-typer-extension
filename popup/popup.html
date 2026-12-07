@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Urdu Typer</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<main>
+  <div class="hero">
+    <div><div class="title">Urdu Typer</div><div id="state" class="state">On</div></div>
+    <input type="checkbox" id="on" class="sw big" aria-label="Turn Urdu typing on or off">
+  </div>
+  <p id="st" class="status">Checking…</p>
+  <div id="warn" hidden><p>Urdu Typer needs permission to run on websites.</p><button id="allow">Allow on all sites</button></div>
+  <label class="row"><span>This site<br><b id="host"></b></span><input type="checkbox" id="site" class="sw" aria-label="Enable on this site"></label>
+  <div class="btns"><button id="boxbtn">Urdu box</button><button id="opts">Settings</button></div>
+  <p class="foot">Alt+Shift+U on/off · Alt+Shift+K Urdu box</p>
+</main>
+<script src="popup.js"></script>
+</body></html>
