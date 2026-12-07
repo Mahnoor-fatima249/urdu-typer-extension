@@ -1,0 +1,14 @@
+# Ignore environment files and sensitive data
+.env*
+*.key
+*.pem
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
